@@ -8,6 +8,7 @@
 
 ## Projects
 - [Legacy vs Modern Companies](https://github.com/jorge-zapata-6/legacy-vs-modern)
+- [Linkedin User Prediction App](https://github.com/jorge-zapata-6/linkedin-streamlit-app)
 
 ## Currently Learning
 - Advanced Python for Analytics  
