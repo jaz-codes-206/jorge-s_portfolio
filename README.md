@@ -2,7 +2,7 @@
 
 🎓 MS in Business Analytics @ Georgetown University  
 
-💼 Aspiring data analyst in healthcare, government, and technology 
+💼 Graduate Business/ Data Analytics Student
 
 ⚙️ Skills: Python | SQL | Excel | Tableau | Machine Learning 
 
